@@ -36,7 +36,6 @@ int main() {
 
 ## Private
 
-```cpp
 class BankAccount {
 private:
     double balance;
@@ -61,7 +60,6 @@ int main() {
 
 ## Protected
 
-```cpp
 class Animal {
 protected:
     string name;
